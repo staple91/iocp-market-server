@@ -1,0 +1,17 @@
+; config/server.ini 로 복사한 뒤 DB 계정을 채운다. (server.ini 는 git 에 올리지 않는다)
+; 빌드하면 실행 파일 폴더로 복사된다.
+
+[server]
+port=7777
+; 0 이면 CPU 코어 수
+worker_threads=0
+max_pending_per_session=8
+
+[db]
+host=127.0.0.1
+port=3306
+user=market_app
+password=
+database=portfolio_market
+threads=4
+max_queue=10000

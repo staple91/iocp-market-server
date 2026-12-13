@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+x64/
+*.user
+*.aps
+*.VC.db
+*.VC.opendb
+config/server.ini
